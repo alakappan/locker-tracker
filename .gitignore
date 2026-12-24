@@ -1,0 +1,8 @@
+# NEVER commit your real inventory — it would be exposed on the public web.
+locker-tracker-data.json
+my-locker-data.json
+*-data.json
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
